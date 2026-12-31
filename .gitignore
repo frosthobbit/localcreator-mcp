@@ -1,0 +1,15 @@
+node_modules/
+*.sqlite*
+*.db*
+*.log
+*.tmp
+.env*
+config.json
+profile/
+coverage/
+*.bak
+*.map
+.vscode/
+.idea/
+*.read.json
+*.send.json
